@@ -4,6 +4,6 @@ Pacote de homebrew para Nintendo Switch com Atmosphère, Hekate e aplicativos co
 
 ## Versão atual
 
-**IndicaX 1.23.5.0-5** — compatível com o firmware 23.5.0. Inclui X Updater 1.4.11 e Xfoil 0.4.0.
+**IndicaX 1.23.5.0-6** — compatível com o firmware 23.5.0. Inclui X Updater 1.4.12 e Xfoil 0.4.0.
 
 [Baixar o pacote nas releases](https://github.com/hadrianrab/IndicaX/releases)
