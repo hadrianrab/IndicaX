@@ -1,4 +1,4 @@
-# Componentes do IndicaX 1.23.6.0-1
+# Componentes do IndicaX 1.23.6.0-2
 
 Revisão de 23/12/2026, baseada no IndicaX 1.23.5.0-17. O firmware da Nintendo não faz parte do ZIP. O suporte a 23.6.0 é o declarado pelos projetos de inicialização. Cada aplicativo tem requisitos próprios.
 
@@ -26,13 +26,13 @@ Revisão de 23/12/2026, baseada no IndicaX 1.23.5.0-17. O firmware da Nintendo n
 | [MasterVolume](https://github.com/averne/MasterVolume/releases/tag/v1.2.3) | 1.2.3 | Atualizado de 1.2.2 com arquivos de áudio correspondentes. |
 | [Status Monitor](https://github.com/ppkantorski/Status-Monitor-Overlay/releases/tag/1.4.1%2Br5) | 1.4.1+r5 | Traduções do autor em `config/status-monitor/lang/`. |
 
-O NSParentalControl e seu atalho foram retirados da distribuição. O X Updater 1.4.19 preserva arquivos que não constam no ZIP. Quem já usava o pacote pode consultar as notas da versão no GitHub para retirar os dois itens antigos. A mudança não interfere no controle parental da Nintendo.
+O NSParentalControl e seu atalho foram retirados da distribuição. O X Updater 1.4.21 preserva arquivos que não constam no ZIP. Quem já usava o pacote pode consultar as notas da versão no GitHub para retirar os dois itens antigos. A mudança não interfere no controle parental da Nintendo.
 
 ## Aplicativos
 
 | Aplicativo | Versão incluída | Alteração |
 | --- | --- | --- |
-| [Tinfoil](https://tinfoil.io/Download) | 20.0 v2 | Aplicativo e instalador oficiais, com ícones, bases e licenças. Leia `switch/tinfoil/LEIA-ME.txt`. |
+| [Tinfoil](https://tinfoil.io/Download) | 20.0 v2 | Applet oficial no lugar do instalador. O X Updater 1.4.21 pode ajustar o perfil com backup. Leia `switch/tinfoil/LEIA-ME.txt`. |
 | [DBI em português do Brasil](https://github.com/rashevskyv/DBIPatcher/releases/tag/921) | 921 | Substitui 912. Executável e tradução PT-BR da revisão 0.0.124 de 21/12. |
 | [Akira](https://github.com/chiaki-ng/akira/releases/tag/v1.1.0) | 1.1.0 | Atualizado de 0.6.3. |
 | [Nexus Manager](https://github.com/TechRepairs4U/Nexus-Manager/releases/tag/v0.2.95) | 0.2.95 | Atualizado de 0.2.7, com licença e avisos de terceiros. |
@@ -41,7 +41,7 @@ O NSParentalControl e seu atalho foram retirados da distribuição. O X Updater 
 
 ### Verificações adicionais
 
-Os binários de [Xfoil 0.7.13](https://github.com/hadrianrab/Xfoil/releases/tag/v0.7.13) e [X Updater 1.4.19](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.19) coincidem com os arquivos publicados. O conjunto de certificados do Xfoil confere com o [distribuído pelo curl](https://curl.se/docs/caextract.html).
+O [X Updater 1.4.21](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.21) acompanha o pacote. O Xfoil 0.7.13 permanece igual ao distribuído na versão anterior.
 
 As versões conferidas de JKSV, Moonlight, PortNX, NX Region Manager, AmiiboGenerator, Hekate Toolbox, Battery Desync Fix, SysDVR, emuiibo, EdiZon Overlay e NXThemes Installer foram mantidas. Os 22 arquivos de [temas](https://github.com/exelix11/theme-patches) já coincidiam com a origem.
 
