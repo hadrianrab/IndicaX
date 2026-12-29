@@ -1,6 +1,6 @@
-# Componentes do IndicaX 1.23.6.0-3
+# Componentes do IndicaX 1.23.6.0-4
 
-Revisão de 29/12/2026, baseada no IndicaX 1.23.6.0-2. As tabelas registram também mudanças das versões anteriores. O firmware da Nintendo não faz parte do ZIP. O suporte a 23.6.0 é o declarado pelos projetos de inicialização. Cada aplicativo tem requisitos próprios.
+Revisão de 29/12/2026, baseada no IndicaX 1.23.6.0-3. As tabelas registram também mudanças das versões anteriores. O firmware da Nintendo não faz parte do ZIP. O suporte a 23.6.0 é o declarado pelos projetos de inicialização. Cada aplicativo tem requisitos próprios.
 
 ## Inicialização e menu
 
@@ -26,13 +26,13 @@ Revisão de 29/12/2026, baseada no IndicaX 1.23.6.0-2. As tabelas registram tamb
 | [MasterVolume](https://github.com/averne/MasterVolume/releases/tag/v1.2.3) | 1.2.3 | Atualizado de 1.2.2 com arquivos de áudio correspondentes. |
 | [Status Monitor](https://github.com/ppkantorski/Status-Monitor-Overlay/releases/tag/1.4.1%2Br5) | 1.4.1+r5 | Traduções do autor em `config/status-monitor/lang/`. |
 
-O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.23 pode remover cópias obsoletas de origem verificada durante a atualização. O controle parental da Nintendo permanece inalterado.
+O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.24 pode remover cópias obsoletas de origem verificada durante a atualização. O controle parental da Nintendo permanece inalterado.
 
 ## Aplicativos
 
 | Aplicativo | Versão incluída | Alteração |
 | --- | --- | --- |
-| [Tinfoil Installer](https://tinfoil.io/Download) | 23.0 R6 | O instalador substitui o Applet do IndicaX -2. A versão exibida no HOME pode ser diferente. Foram excluídos do ZIP os bancos de dados pré-carregados. |
+| [Tinfoil Installer](https://tinfoil.io/Download) | 23.0 R6 | O instalador substitui o Applet do IndicaX -2. A versão exibida no HOME pode ser diferente. Inclui a base US/en do Installer. O cache de ícones e o banco de cheats ficam fora do ZIP. |
 | [DBI em português do Brasil](https://github.com/rashevskyv/DBIPatcher/releases/tag/921) | 921 | Executável e tradução PT-BR da revisão 0.0.125, publicados juntos em 26/12. |
 | [Akira](https://github.com/chiaki-ng/akira/releases/tag/v1.2.0) | 1.2.0 | Atualizado de 1.1.0. |
 | [Nexus Manager](https://github.com/TechRepairs4U/Nexus-Manager/releases/tag/v0.2.96) | 0.2.96 R1 | Atualizado de 0.2.95. Inclui correções de leitura USB e os avisos de licença. |
@@ -41,7 +41,7 @@ O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.23 pode r
 
 ### Verificações adicionais
 
-O [X Updater 1.4.23](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.23) acompanha o pacote. O [Xfoil 0.7.13](https://github.com/hadrianrab/Xfoil/releases/tag/v0.7.13) permanece na versão publicada.
+O [X Updater 1.4.24](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.24) acompanha o pacote e preserva a base de títulos se já houver conteúdo. O [Xfoil 0.7.13](https://github.com/hadrianrab/Xfoil/releases/tag/v0.7.13) permanece na versão publicada.
 
 As versões conferidas de JKSV, Moonlight, PortNX, NX Region Manager, AmiiboGenerator, Hekate Toolbox, Battery Desync Fix, SysDVR, emuiibo, EdiZon Overlay e NXThemes Installer foram mantidas. Os 22 arquivos de [temas](https://github.com/exelix11/theme-patches) já coincidiam com a origem.
 
