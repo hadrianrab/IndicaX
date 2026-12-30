@@ -1,6 +1,6 @@
-# Componentes do IndicaX 1.23.6.0-4
+# Componentes do IndicaX 1.23.6.0-5
 
-Revisão de 29/12/2026, baseada no IndicaX 1.23.6.0-3. As tabelas registram também mudanças das versões anteriores. O firmware da Nintendo não faz parte do ZIP. O suporte a 23.6.0 é o declarado pelos projetos de inicialização. Cada aplicativo tem requisitos próprios.
+Revisão de 30/12/2026, baseada no IndicaX 1.23.6.0-4. Os aplicativos atualizados nesta revisão são o X Updater 1.4.25 e o Xfoil 0.7.14. As tabelas registram também mudanças das versões anteriores. O firmware da Nintendo não faz parte do ZIP. O suporte a 23.6.0 é o declarado pelos projetos de inicialização. Cada aplicativo tem requisitos próprios.
 
 ## Inicialização e menu
 
@@ -26,7 +26,7 @@ Revisão de 29/12/2026, baseada no IndicaX 1.23.6.0-3. As tabelas registram tamb
 | [MasterVolume](https://github.com/averne/MasterVolume/releases/tag/v1.2.3) | 1.2.3 | Atualizado de 1.2.2 com arquivos de áudio correspondentes. |
 | [Status Monitor](https://github.com/ppkantorski/Status-Monitor-Overlay/releases/tag/1.4.1%2Br5) | 1.4.1+r5 | Traduções do autor em `config/status-monitor/lang/`. |
 
-O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.24 pode remover cópias obsoletas de origem verificada durante a atualização. O controle parental da Nintendo permanece inalterado.
+O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.25 pode remover cópias obsoletas de origem verificada durante a atualização. O controle parental da Nintendo permanece inalterado.
 
 ## Aplicativos
 
@@ -41,7 +41,7 @@ O NSParentalControl e o overlay continuam fora do ZIP. O X Updater 1.4.24 pode r
 
 ### Verificações adicionais
 
-O [X Updater 1.4.24](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.24) acompanha o pacote e preserva a base de títulos se já houver conteúdo. O [Xfoil 0.7.13](https://github.com/hadrianrab/Xfoil/releases/tag/v0.7.13) permanece na versão publicada.
+O [X Updater 1.4.25](https://github.com/hadrianrab/XUpdater/releases/tag/v1.4.25) acompanha o pacote e preserva a base de títulos se já houver conteúdo. O [Xfoil 0.7.14](https://github.com/hadrianrab/Xfoil/releases) preserva a fila na atualização da mesma fonte e oferece nova tentativa individual após falha.
 
 As versões conferidas de JKSV, Moonlight, PortNX, NX Region Manager, AmiiboGenerator, Hekate Toolbox, Battery Desync Fix, SysDVR, emuiibo, EdiZon Overlay e NXThemes Installer foram mantidas. Os 22 arquivos de [temas](https://github.com/exelix11/theme-patches) já coincidiam com a origem.
 
